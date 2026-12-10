@@ -1,6 +1,7 @@
 // NovaLink — anteprime per Campagna e Pagamento: index.html?stile=cinema oppure ?stile=grafica
 (() => {
-  const mode = new URLSearchParams(location.search).get('stile');
+  // lo stile grafico è quello scelto: è il predefinito (?stile=cinema resta solo come anteprima)
+  const mode = new URLSearchParams(location.search).get('stile') || 'grafica';
   if (mode !== 'cinema' && mode !== 'grafica') return;
   const camp = document.querySelector('[data-sec="campaign"]'), pay = document.querySelector('[data-sec="pay"]');
   if (!camp || !pay) return;
