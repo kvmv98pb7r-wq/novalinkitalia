@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /area-partner.html
+Sitemap: https://novalinkitalia.com/sitemap.xml
